@@ -1,0 +1,113 @@
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #000000;
+    height: 82px;
+}
+.header-logo {
+    width: 370px;
+    height: 36px;
+    margin-left: 40px;
+}
+.header-nav {
+    display: flex;
+    align-items: center;
+    width: 463px;
+    gap: 37px;
+    font-size: 24px;
+}
+.header-nav__button {
+    color: #fff;
+    text-decoration: none;
+    background-color: #000;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+body {
+    background-color: #F0EFF2;
+    color: #737373;
+    font-size: 16px;
+}
+
+.list-content, .detail-content {
+    width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+.list-heading {
+    display: flex;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.title-bar {
+    width: 6px;
+    height: 28px;
+    background-color: #000;
+    margin-right: 12px;
+}
+
+.month-nav,
+.list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    border-radius: 8px;
+    padding: 14px 20px;
+    margin-bottom: 30px;
+}
+
+.date-nav {
+    color: #000000;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.arrow {
+    width: 20px;
+}
+
+.calender {
+    width: 25px;
+}
+
+.date-nav a {
+    color: #737373;
+    font-size: 16px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.list {
+    margin-top: 45px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+
+}
+
+.list th {
+    text-align: center;
+    padding: 14px;
+    border-bottom: 3px solid #E1E1E1;
+}
+
+.list td {
+    text-align: center;
+    border-bottom: 2px solid #E1E1E1;
+    padding: 14px;
+}
+.detail {
+    font-weight: bold;
+    color: #000000;
+    text-decoration: none;
+}

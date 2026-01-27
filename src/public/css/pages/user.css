@@ -1,0 +1,55 @@
+body {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.user-content {
+    max-width: 680px;
+    height: 656px;
+    margin: 0 auto;
+    text-align: center;
+}
+.user-form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+label {
+    font-weight: bold;
+    font-size: 24px;
+    padding-top: 40px;
+}
+input {
+    height: 57px;
+    font-size: 24px;
+    border: 1px solid #5F5F5F;
+    border-radius: 4px;
+}
+.error-message {
+    color: #FF5555;
+}
+.user-link {
+    text-align: center;
+    margin-top: 20px;
+    color: #0073CC;
+    text-decoration: none;
+    font-size: 20px;
+}
+.button {
+    width: 100%;
+    margin-top: 60px;
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    height: 60px;
+    font-size: 26px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.title {
+    font-size: 36px;
+    font-weight: bold;
+    margin: 98px 0;
+    text-align: center;
+}

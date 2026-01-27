@@ -1,0 +1,116 @@
+.date-year, .date-md {
+    display: inline-block;
+}
+.date-year {
+    margin-right: 160px;
+}
+.time-range {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 316px;
+}
+input{
+    width: 103px;
+    height: 29px;
+    text-align: center;
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: bold;
+    border: 1px solid #E1E1E1;
+    border-radius: 4px;
+    
+}
+input[type="time"]::-webkit-calendar-picker-indicator {
+    display: none;
+    -webkit-appearance: none;
+}
+textarea{
+    width: 316px;
+    height: 72px;
+    resize: none;
+    border: 1px solid #D9D9D9;
+    border-radius: 4px;
+}
+.action-area{
+    display: flex;
+    justify-content: flex-end;
+}
+.approved-text{
+    font-size: 18px;
+    color: rgba(255, 0, 0, 0.5);
+}
+.button {
+    width: 130px;
+    height: 60px;
+    margin-top: 60px;
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 26px;
+    font-weight: bold;
+    cursor: pointer;
+}
+@media screen and (min-width: 768px) and (max-width: 850px) {
+
+    .list-content,
+    .detail-content {
+        padding: 24px 16px;
+    }
+
+    /* tableを縦並びに */
+    table,
+    tbody,
+    tr {
+        display: block;
+        width: 100%;
+    }
+
+    tr {
+        padding: 12px 0;
+    }
+
+    th {
+        display: block;
+        width: 100%;
+        padding: 8px 0 4px;
+        border-bottom: none;
+        font-size: 14px;
+    }
+
+    td {
+        display: block;
+        width: 100%;
+        padding: 4px 0 8px;
+        border-bottom: none;
+        white-space: normal;
+    }
+
+    .date-year {
+        margin-right: 0;
+    }
+
+    .time-range {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        max-width: 100%;
+    }
+
+    input,
+    textarea {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .action-area {
+        justify-content: center;
+    }
+
+    .button {
+        width: 100%;
+        max-width: 320px;
+        margin-top: 40px;
+    }
+}

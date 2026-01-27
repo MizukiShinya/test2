@@ -1,0 +1,86 @@
+.attendance-content {
+    background-color: #f4f4f4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.attendance-card {
+    text-align: center;
+    margin: 150px auto;
+}
+.status-badge {
+    display: inline-block;
+    padding: 6px 20px;
+    background-color: #C8C8C8;
+    color: #696969;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: bold;
+}
+.attendance-date {
+    font-size: 40px;
+}
+.attendance-time {
+    font-size: 80px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.work-button {
+    width: 221px;
+    height: 77px;
+    border-radius: 20px;
+    background-color: #000;
+    color: #fff;
+    font-size: 32px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+.break-button{
+    width: 221px;
+    height: 77px;
+    border-radius: 20px;
+    background-color: #fff;
+    color: #000;
+    font-size: 32px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+.attendance-button {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    margin-top: 20px;
+}
+.finish{
+    font-size: 26px;
+    font-weight: bold;
+}
+@media screen and (min-width: 768px) and (max-width: 850px) {
+
+    .attendance-card {
+        margin: 80px auto;
+    }
+
+    .attendance-date {
+        font-size: 28px;
+    }
+
+    .attendance-time {
+        font-size: 52px;
+    }
+
+    .attendance-button {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .work-button,
+    .break-button {
+        width: 100%;
+        max-width: 280px;
+        height: 64px;
+        font-size: 24px;
+    }
+}
