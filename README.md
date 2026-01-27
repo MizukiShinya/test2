@@ -173,15 +173,15 @@ Email: admin@example.com
 Password: password123
 
 ## 使用技術(実行環境)
-PHP：8.1
-Laravel：8.4
-Laravel Fortify：1.19.1
-MySQL：11.8.3
+- PHP：8.1
+- Laravel：8.4
+- Laravel Fortify：1.19.1
+- MySQL：11.8.3
 
 ## ER図
 ![ER図](/.png)
 
 ## URL
-開発環境：http://localhost/
-MailHog：http://localhost:8025/
-phpMyAdmin：http://localhost:8080/
+- 開発環境：http://localhost/
+- MailHog：http://localhost:8025/
+- phpMyAdmin：http://localhost:8080/
