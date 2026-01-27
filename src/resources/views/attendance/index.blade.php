@@ -8,7 +8,7 @@
 @section('content')
 <div class="attendance-content">
     <div class="attendance-card">
-        @if(!$attendance)
+        @if(!$attendance || !$attendance->work_start_at)
             <form action="{{ route('attendance.start.store') }}" method="post">
             @csrf
                 <span class="status-badge">{{ $attendance?->status_label ?? '勤務外' }}</span>

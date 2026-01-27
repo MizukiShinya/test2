@@ -12,11 +12,10 @@ class UserSeeder extends Seeder
     {
         User::factory()->count(5)->create();
 
-        User::firstOrCreate(
-            ['email' => 'user@example.com'],
-            [
-                'name'     => '一般 太郎',
-                'password' => Hash::make('password'),
+        User::firstOrCreate([
+            'name'     => '一般 太郎',
+            'email' => 'user@example.com',
+            'password' => Hash::make('password'),
             ]
         );
     }

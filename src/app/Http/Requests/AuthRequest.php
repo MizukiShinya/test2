@@ -60,16 +60,4 @@ class AuthRequest extends FormRequest
             'password.required' => 'パスワードを入力してください',
         ];
     }
-
-    public function authenticate(): void
-    {
-        // ログイン時のみ実行
-        if ($this->routeIs('login')) {
-            if (! Auth::attempt($this->only('email', 'password'))) {
-                throw ValidationException::withMessages([
-                    'login' => 'ログイン情報が登録されていません',
-                ]);
-            }
-        }
-    }
 }

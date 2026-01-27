@@ -43,14 +43,18 @@
                 <tr>
                     <th>出勤</th>
                     <td>
-                        <input type="time" name="work_start_at" value="{{ old('work_start_at', optional($attendance->work_start_at)->format('H:i')) }}">
+                        <div class="time-range">
+                            <input type="time" name="work_start_at" value="{{ old('work_start_at', optional($attendance->work_start_at)->format('H:i')) }}">
+                        </div>
                     </td>
                 </tr>
 
                 <tr>
                     <th>退勤</th>
                     <td>
-                        <input type="time" name="work_end_at" value="{{ old('work_end_at', optional($attendance->work_end_at)->format('H:i')) }}">
+                        <div class="time-range">
+                            <input type="time" name="work_end_at" value="{{ old('work_end_at', optional($attendance->work_end_at)->format('H:i')) }}">
+                        </div>
                     </td>
                 </tr>
 

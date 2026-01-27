@@ -25,7 +25,7 @@
                     <td>{{ $user->name }}</td>
                     <td>{{ $user->email }}</td>
                     <td>
-                        <a href="{{ route('admin.attendance.staff', $user) }}">詳細</a>
+                        <a class="detail" href="{{ route('admin.attendance.staff', $user) }}">詳細</a>
                     </td>
                 </tr>
             @endforeach

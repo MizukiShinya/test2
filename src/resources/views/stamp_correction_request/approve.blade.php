@@ -35,10 +35,10 @@
                 <th>出勤・退勤</th>
                 <td>
                     <div class="time-range">
-                        {{ $correctRequest->after_work_start_at }}
+                        {{ optional($correctRequest->after_work_start_at)->format('H:i') }}
                         <span>〜</span>
-                    {{ $correctRequest->after_work_end_at }}
-                    <div class="time-range">
+                        {{ optional($correctRequest->after_work_end_at)->format('H:i') }}
+                    </div>
                 </td>
             </tr>
             <tr>
@@ -71,9 +71,13 @@
     </div>
 
     @if($correctRequest->status === 'pending')
-        <button class="button" type="submit">承認</button>
+        <div class="action-area">
+            <button class="button" type="submit">承認</button>
+        </div>
     @elseif($correctRequest->status === 'approved')
-        <button disabled>承認済み</button>
+        <div class="action-area">
+            <button disabled>承認済み</button>
+        </div>
     @endif
     </form>
 </div>

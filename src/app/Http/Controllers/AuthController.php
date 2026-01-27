@@ -38,11 +38,10 @@ class AuthController extends Controller
 
         $request->session()->regenerate();
 
-        $user = Auth::user();
-        if (!$user->hasVerifiedEmail()) {
-            Auth::logout();
+        if (!Auth::user()->hasVerifiedEmail()) {
             return redirect()->route('verification.notice');
         }
+
         return redirect()->route('attendance.index');
     }
 

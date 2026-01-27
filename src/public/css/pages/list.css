@@ -13,14 +13,23 @@
     font-weight: bold;
     text-decoration: none;
 }
+
+.list td {
+    text-align: center;
+}
+.detail {
+    font-weight: bold;
+    color: #000000;
+    text-decoration: none;
+}
 .button {
-    width: 100%;
+    width: 130px;
+    height: 60px;
     margin-top: 60px;
     background: #000;
     color: #fff;
     border: none;
     border-radius: 5px;
-    height: 60px;
     font-size: 26px;
     font-weight: bold;
     cursor: pointer;

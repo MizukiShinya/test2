@@ -10,6 +10,7 @@
     <h1 class="title">ログイン</h1>
     <form class="user-form" action="{{route('login')}}" method="post">
     @csrf
+    
     {{-- ログイン失敗時の共通エラー --}}
     @if ($errors->has('login'))
         <p class="error-message">{{ $errors->first('login') }}</p>
